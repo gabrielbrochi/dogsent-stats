@@ -1,14 +1,14 @@
 {
   "privacy_mode": "public",
   "winrate": 0.5357,
-  "total_matches": 389,
+  "total_matches": 390,
   "first_match_date": "2020-01-23T22:05:18.000Z",
   "name": "dAn",
   "bans": [],
   "steam64_id": "76561198904707128",
   "id": "72e4d5b9-e0af-4fec-800d-0917841a2b97",
   "ranks": {
-    "leetify": -3.25,
+    "leetify": -3.02,
     "premier": 11512,
     "faceit": 4,
     "faceit_elo": null,
@@ -62,38 +62,57 @@
     ]
   },
   "rating": {
-    "aim": 59.4835,
+    "aim": 61.0261,
     "positioning": 58.3166,
-    "utility": 68.2688,
-    "clutch": 0.1229,
-    "opening": -0.0162,
-    "ct_leetify": -0.0282,
-    "t_leetify": -0.0368
+    "utility": 68.7556,
+    "clutch": 0.135,
+    "opening": -0.0146,
+    "ct_leetify": -0.0254,
+    "t_leetify": -0.035
   },
   "stats": {
-    "accuracy_enemy_spotted": 37.7302,
-    "accuracy_head": 9.6669,
-    "counter_strafing_good_shots_ratio": 80.6152,
-    "ct_opening_aggression_success_rate": 48.9076,
-    "ct_opening_duel_success_percentage": 38.5853,
-    "flashbang_hit_foe_avg_duration": 2.8147,
-    "flashbang_hit_foe_per_flashbang": 0.739,
-    "flashbang_hit_friend_per_flashbang": 0.3595,
-    "flashbang_leading_to_kill": 6.0253,
-    "flashbang_thrown": 12.5731,
-    "he_foes_damage_avg": 13.1303,
+    "accuracy_enemy_spotted": 38.0868,
+    "accuracy_head": 10.0303,
+    "counter_strafing_good_shots_ratio": 80.4809,
+    "ct_opening_aggression_success_rate": 52.9412,
+    "ct_opening_duel_success_percentage": 39.5937,
+    "flashbang_hit_foe_avg_duration": 2.8349,
+    "flashbang_hit_foe_per_flashbang": 0.7329,
+    "flashbang_hit_friend_per_flashbang": 0.345,
+    "flashbang_leading_to_kill": 6.0423,
+    "flashbang_thrown": 12.5328,
+    "he_foes_damage_avg": 13.1941,
     "he_friends_damage_avg": 0.5884,
-    "preaim": 11.3164,
-    "reaction_time_ms": 641.758,
-    "spray_accuracy": 43.767,
-    "t_opening_aggression_success_rate": 58.1513,
-    "t_opening_duel_success_percentage": 46.7923,
-    "traded_deaths_success_percentage": 52.1116,
-    "trade_kill_opportunities_per_round": 0.2118,
+    "preaim": 11.3886,
+    "reaction_time_ms": 636.4336,
+    "spray_accuracy": 43.9594,
+    "t_opening_aggression_success_rate": 54.1176,
+    "t_opening_duel_success_percentage": 45.4479,
+    "traded_deaths_success_percentage": 51.1032,
+    "trade_kill_opportunities_per_round": 0.2185,
     "trade_kills_success_percentage": 51.5441,
-    "utility_on_death_avg": 238.5798
+    "utility_on_death_avg": 234.5462
   },
   "recent_matches": [
+    {
+      "id": "13eb31e1-937c-4a31-9315-3171926588c7",
+      "finished_at": "2026-12-02T02:37:39.000Z",
+      "data_source": "matchmaking",
+      "outcome": "loss",
+      "rank": 7,
+      "rank_type": 12,
+      "map_name": "de_inferno",
+      "leetify_rating": -0.0212,
+      "score": [
+        11,
+        13
+      ],
+      "preaim": 12.16,
+      "reaction_time_ms": 602,
+      "accuracy_enemy_spotted": 38.51,
+      "accuracy_head": 16.42,
+      "spray_accuracy": 38.1
+    },
     {
       "id": "80b683c2-e65e-4f37-8940-0c473af65a3e",
       "finished_at": "2026-12-01T01:32:53.000Z",
@@ -955,7 +974,6 @@
       "data_source": "gamers_club",
       "outcome": "loss",
       "rank": 0,
-      "rank_type": null,
       "map_name": "de_mirage",
       "leetify_rating": -0.0923,
       "score": [
@@ -1012,7 +1030,6 @@
       "data_source": "gamers_club",
       "outcome": "win",
       "rank": 0,
-      "rank_type": null,
       "map_name": "de_mirage",
       "leetify_rating": -0.0155,
       "score": [
@@ -1031,7 +1048,6 @@
       "data_source": "gamers_club",
       "outcome": "loss",
       "rank": 0,
-      "rank_type": null,
       "map_name": "de_inferno",
       "leetify_rating": -0.0476,
       "score": [
@@ -1974,39 +1990,20 @@
       "accuracy_enemy_spotted": 28,
       "accuracy_head": 19.35,
       "spray_accuracy": 13.33
-    },
-    {
-      "id": "6b0af026-0e31-4a51-a6fb-401c1cc4ecb1",
-      "finished_at": "2026-07-09T01:35:23.000Z",
-      "data_source": "matchmaking",
-      "outcome": "win",
-      "rank": 0,
-      "rank_type": 11,
-      "map_name": "de_mirage",
-      "leetify_rating": -0.0126,
-      "score": [
-        13,
-        6
-      ],
-      "preaim": 15.15,
-      "reaction_time_ms": 883,
-      "accuracy_enemy_spotted": 41.28,
-      "accuracy_head": 10,
-      "spray_accuracy": 31.58
     }
   ],
   "recent_teammates": [
     {
       "steam64_id": "76561198077559246",
-      "recent_matches_count": 27
+      "recent_matches_count": 26
     },
     {
       "steam64_id": "76561198306330610",
-      "recent_matches_count": 31
+      "recent_matches_count": 30
     },
     {
       "steam64_id": "76561198074957298",
-      "recent_matches_count": 24
+      "recent_matches_count": 23
     },
     {
       "steam64_id": "76561198077507159",
