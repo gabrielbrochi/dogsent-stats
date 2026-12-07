@@ -1,14 +1,14 @@
 {
   "privacy_mode": "public",
   "winrate": 0.5333,
-  "total_matches": 1892,
+  "total_matches": 1893,
   "first_match_date": "2021-01-02T00:00:14.000Z",
-  "name": "broqi",
+  "name": "⑲ ✓ ☆ broqi",
   "bans": [],
   "steam64_id": "76561198306330610",
   "id": "fb8478cb-603a-4167-9485-69b6dea06144",
   "ranks": {
-    "leetify": 6.88,
+    "leetify": 6.7,
     "premier": 25874,
     "faceit": 10,
     "faceit_elo": null,
@@ -54,38 +54,57 @@
     ]
   },
   "rating": {
-    "aim": 90.3199,
-    "positioning": 81.057,
-    "utility": 63.4025,
-    "clutch": 0.1432,
-    "opening": 0.0642,
-    "ct_leetify": 0.0702,
-    "t_leetify": 0.0675
+    "aim": 90.6582,
+    "positioning": 79.9546,
+    "utility": 62.6234,
+    "clutch": 0.1343,
+    "opening": 0.0608,
+    "ct_leetify": 0.0631,
+    "t_leetify": 0.0709
   },
   "stats": {
-    "accuracy_enemy_spotted": 41.1724,
-    "accuracy_head": 21.9078,
-    "counter_strafing_good_shots_ratio": 71.8877,
-    "ct_opening_aggression_success_rate": 76.9262,
-    "ct_opening_duel_success_percentage": 64.8489,
-    "flashbang_hit_foe_avg_duration": 2.8063,
-    "flashbang_hit_foe_per_flashbang": 0.6993,
-    "flashbang_hit_friend_per_flashbang": 0.2637,
-    "flashbang_leading_to_kill": 13.5029,
-    "flashbang_thrown": 5.0236,
-    "he_foes_damage_avg": 11.1161,
-    "he_friends_damage_avg": 0.7006,
-    "preaim": 8.9487,
-    "reaction_time_ms": 458.6226,
-    "spray_accuracy": 45.0251,
-    "t_opening_aggression_success_rate": 56.0272,
-    "t_opening_duel_success_percentage": 51.887,
-    "traded_deaths_success_percentage": 49.0136,
-    "trade_kill_opportunities_per_round": 0.3569,
-    "trade_kills_success_percentage": 58.6429,
-    "utility_on_death_avg": 401.8302
+    "accuracy_enemy_spotted": 41.0302,
+    "accuracy_head": 22.7723,
+    "counter_strafing_good_shots_ratio": 71.5647,
+    "ct_opening_aggression_success_rate": 76.6694,
+    "ct_opening_duel_success_percentage": 63.1223,
+    "flashbang_hit_foe_avg_duration": 2.7706,
+    "flashbang_hit_foe_per_flashbang": 0.6869,
+    "flashbang_hit_friend_per_flashbang": 0.2642,
+    "flashbang_leading_to_kill": 13.6532,
+    "flashbang_thrown": 5.0032,
+    "he_foes_damage_avg": 10.632,
+    "he_friends_damage_avg": 0.7051,
+    "preaim": 8.8214,
+    "reaction_time_ms": 456.911,
+    "spray_accuracy": 44.263,
+    "t_opening_aggression_success_rate": 55.5378,
+    "t_opening_duel_success_percentage": 51.3516,
+    "traded_deaths_success_percentage": 49.1989,
+    "trade_kill_opportunities_per_round": 0.3498,
+    "trade_kills_success_percentage": 57.3083,
+    "utility_on_death_avg": 400.5978
   },
   "recent_matches": [
+    {
+      "id": "147b415c-8a1e-4229-9274-a7400e99c81b",
+      "finished_at": "2026-12-07T03:20:33.049Z",
+      "data_source": "gamers_club",
+      "outcome": "loss",
+      "rank": 19,
+      "rank_type": null,
+      "map_name": "de_mirage",
+      "leetify_rating": 0.0414,
+      "score": [
+        13,
+        16
+      ],
+      "preaim": 7.48,
+      "reaction_time_ms": 453,
+      "accuracy_enemy_spotted": 41.25,
+      "accuracy_head": 28.36,
+      "spray_accuracy": 30.91
+    },
     {
       "id": "e5402618-a340-4c1d-ad7f-4eda42aeca65",
       "finished_at": "2026-12-06T18:09:53.000Z",
@@ -1966,35 +1985,28 @@
       "accuracy_enemy_spotted": 46.84,
       "accuracy_head": 18.31,
       "spray_accuracy": 47.62
-    },
-    {
-      "id": "d9444bd9-b7b7-4176-b30c-f15f99c19a96",
-      "finished_at": "2026-09-08T01:22:58.372Z",
-      "data_source": "gamers_club",
-      "outcome": "loss",
-      "rank": 19,
-      "rank_type": null,
-      "map_name": "de_cache",
-      "leetify_rating": -0.0308,
-      "score": [
-        7,
-        13
-      ],
-      "preaim": 4.98,
-      "reaction_time_ms": 359,
-      "accuracy_enemy_spotted": 27.27,
-      "accuracy_head": 30.77,
-      "spray_accuracy": 50
     }
   ],
   "recent_teammates": [
+    {
+      "steam64_id": "76561198207113507",
+      "recent_matches_count": 35
+    },
+    {
+      "steam64_id": "76561198353333016",
+      "recent_matches_count": 37
+    },
+    {
+      "steam64_id": "76561199079947549",
+      "recent_matches_count": 26
+    },
     {
       "steam64_id": "76561198077507159",
       "recent_matches_count": 13
     },
     {
       "steam64_id": "76561198453992619",
-      "recent_matches_count": 30
+      "recent_matches_count": 29
     },
     {
       "steam64_id": "76561198904707128",
@@ -2002,19 +2014,7 @@
     },
     {
       "steam64_id": "76561198077559246",
-      "recent_matches_count": 46
-    },
-    {
-      "steam64_id": "76561198207113507",
-      "recent_matches_count": 34
-    },
-    {
-      "steam64_id": "76561198353333016",
-      "recent_matches_count": 36
-    },
-    {
-      "steam64_id": "76561199079947549",
-      "recent_matches_count": 25
+      "recent_matches_count": 45
     },
     {
       "steam64_id": "76561198437444723",
