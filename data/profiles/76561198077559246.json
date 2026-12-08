@@ -1,15 +1,15 @@
 {
   "privacy_mode": "public",
   "winrate": 0.5517,
-  "total_matches": 1597,
+  "total_matches": 1598,
   "first_match_date": "2020-10-09T00:26:23.000Z",
-  "name": "⑰ ✓ pakus",
+  "name": "pakus",
   "bans": [],
   "steam64_id": "76561198077559246",
   "id": "aa281c44-5ef3-4078-9122-429039becedb",
   "ranks": {
-    "leetify": 1.27,
-    "premier": 23222,
+    "leetify": 1.02,
+    "premier": 23384,
     "faceit": 8,
     "faceit_elo": null,
     "wingman": 12,
@@ -66,45 +66,63 @@
     ]
   },
   "rating": {
-    "aim": 81.594,
-    "positioning": 71.226,
-    "utility": 63.5587,
-    "clutch": 0.1004,
-    "opening": 0.0457,
-    "ct_leetify": 0.0284,
-    "t_leetify": -0.0032
+    "aim": 81.8589,
+    "positioning": 70.5402,
+    "utility": 61.7211,
+    "clutch": 0.1001,
+    "opening": 0.0464,
+    "ct_leetify": 0.0241,
+    "t_leetify": -0.0039
   },
   "stats": {
-    "accuracy_enemy_spotted": 39.6262,
-    "accuracy_head": 13.788,
-    "counter_strafing_good_shots_ratio": 79.6864,
-    "ct_opening_aggression_success_rate": 69.7531,
-    "ct_opening_duel_success_percentage": 67.567,
-    "flashbang_hit_foe_avg_duration": 3.1522,
-    "flashbang_hit_foe_per_flashbang": 0.6424,
-    "flashbang_hit_friend_per_flashbang": 0.334,
-    "flashbang_leading_to_kill": 6.4868,
-    "flashbang_thrown": 10.6219,
-    "he_foes_damage_avg": 7.5944,
-    "he_friends_damage_avg": 0.6742,
-    "preaim": 7.6797,
-    "reaction_time_ms": 559.8981,
-    "spray_accuracy": 41.693,
-    "t_opening_aggression_success_rate": 60.4938,
-    "t_opening_duel_success_percentage": 41.8596,
-    "traded_deaths_success_percentage": 52.1583,
-    "trade_kill_opportunities_per_round": 0.2485,
-    "trade_kills_success_percentage": 48.2261,
-    "utility_on_death_avg": 294.909
+    "accuracy_enemy_spotted": 39.9832,
+    "accuracy_head": 13.8825,
+    "counter_strafing_good_shots_ratio": 79.6264,
+    "ct_opening_aggression_success_rate": 69.5652,
+    "ct_opening_duel_success_percentage": 67.3655,
+    "flashbang_hit_foe_avg_duration": 3.0571,
+    "flashbang_hit_foe_per_flashbang": 0.6207,
+    "flashbang_hit_friend_per_flashbang": 0.3367,
+    "flashbang_leading_to_kill": 6.5271,
+    "flashbang_thrown": 10.2966,
+    "he_foes_damage_avg": 7.7951,
+    "he_friends_damage_avg": 0.6784,
+    "preaim": 7.8832,
+    "reaction_time_ms": 558.5683,
+    "spray_accuracy": 41.6722,
+    "t_opening_aggression_success_rate": 57.1429,
+    "t_opening_duel_success_percentage": 40.8775,
+    "traded_deaths_success_percentage": 52.3167,
+    "trade_kill_opportunities_per_round": 0.2484,
+    "trade_kills_success_percentage": 49.354,
+    "utility_on_death_avg": 301.1755
   },
   "recent_matches": [
+    {
+      "id": "6c49312c-ed2c-4ce9-8436-9feb107aafed",
+      "finished_at": "2026-12-08T02:31:13.000Z",
+      "data_source": "matchmaking",
+      "outcome": "win",
+      "rank": 23384,
+      "rank_type": 11,
+      "map_name": "de_nuke",
+      "leetify_rating": -0.0615,
+      "score": [
+        13,
+        7
+      ],
+      "preaim": 9.37,
+      "reaction_time_ms": 492,
+      "accuracy_enemy_spotted": 37.29,
+      "accuracy_head": 13.33,
+      "spray_accuracy": 36.59
+    },
     {
       "id": "077523c4-b4fd-4020-bd62-86a3f4aea4f9",
       "finished_at": "2026-12-04T18:22:43.767Z",
       "data_source": "gamers_club",
       "outcome": "win",
       "rank": 17,
-      "rank_type": null,
       "map_name": "de_inferno",
       "leetify_rating": 0.0152,
       "score": [
@@ -180,7 +198,6 @@
       "data_source": "gamers_club",
       "outcome": "win",
       "rank": 17,
-      "rank_type": null,
       "map_name": "de_inferno",
       "leetify_rating": 0.0516,
       "score": [
@@ -218,7 +235,6 @@
       "data_source": "gamers_club",
       "outcome": "loss",
       "rank": 17,
-      "rank_type": null,
       "map_name": "de_mirage",
       "leetify_rating": 0.0114,
       "score": [
@@ -294,7 +310,6 @@
       "data_source": "gamers_club",
       "outcome": "loss",
       "rank": 17,
-      "rank_type": null,
       "map_name": "de_nuke",
       "leetify_rating": -0.0164,
       "score": [
@@ -313,7 +328,6 @@
       "data_source": "gamers_club",
       "outcome": "win",
       "rank": 17,
-      "rank_type": null,
       "map_name": "de_mirage",
       "leetify_rating": 0.0303,
       "score": [
@@ -332,7 +346,6 @@
       "data_source": "gamers_club",
       "outcome": "win",
       "rank": 17,
-      "rank_type": null,
       "map_name": "de_inferno",
       "leetify_rating": -0.017,
       "score": [
@@ -351,7 +364,6 @@
       "data_source": "gamers_club",
       "outcome": "win",
       "rank": 17,
-      "rank_type": null,
       "map_name": "de_mirage",
       "leetify_rating": 0.0313,
       "score": [
@@ -370,7 +382,6 @@
       "data_source": "gamers_club",
       "outcome": "win",
       "rank": 17,
-      "rank_type": null,
       "map_name": "de_mirage",
       "leetify_rating": 0.0042,
       "score": [
@@ -389,7 +400,6 @@
       "data_source": "gamers_club",
       "outcome": "loss",
       "rank": 0,
-      "rank_type": null,
       "map_name": "de_mirage",
       "leetify_rating": 0.0009,
       "score": [
@@ -408,7 +418,6 @@
       "data_source": "gamers_club",
       "outcome": "win",
       "rank": 0,
-      "rank_type": null,
       "map_name": "de_nuke",
       "leetify_rating": 0.0255,
       "score": [
@@ -522,7 +531,6 @@
       "data_source": "gamers_club",
       "outcome": "win",
       "rank": 0,
-      "rank_type": null,
       "map_name": "de_mirage",
       "leetify_rating": 0.0545,
       "score": [
@@ -579,7 +587,6 @@
       "data_source": "gamers_club",
       "outcome": "loss",
       "rank": 0,
-      "rank_type": null,
       "map_name": "de_inferno",
       "leetify_rating": -0.041,
       "score": [
@@ -598,7 +605,6 @@
       "data_source": "gamers_club",
       "outcome": "loss",
       "rank": 0,
-      "rank_type": null,
       "map_name": "de_mirage",
       "leetify_rating": 0.0201,
       "score": [
@@ -617,7 +623,6 @@
       "data_source": "gamers_club",
       "outcome": "loss",
       "rank": 0,
-      "rank_type": null,
       "map_name": "de_mirage",
       "leetify_rating": 0.0033,
       "score": [
@@ -636,7 +641,6 @@
       "data_source": "gamers_club",
       "outcome": "loss",
       "rank": 0,
-      "rank_type": null,
       "map_name": "de_mirage",
       "leetify_rating": -0.0107,
       "score": [
@@ -674,7 +678,6 @@
       "data_source": "gamers_club",
       "outcome": "win",
       "rank": 0,
-      "rank_type": null,
       "map_name": "de_ancient",
       "leetify_rating": 0.1008,
       "score": [
@@ -693,7 +696,6 @@
       "data_source": "gamers_club",
       "outcome": "win",
       "rank": 0,
-      "rank_type": null,
       "map_name": "de_inferno",
       "leetify_rating": 0.016,
       "score": [
@@ -1149,7 +1151,6 @@
       "data_source": "manual_rush",
       "outcome": "loss",
       "rank": 0,
-      "rank_type": null,
       "map_name": "rush_001",
       "leetify_rating": 0.0551,
       "score": [
@@ -1358,7 +1359,6 @@
       "data_source": "gamers_club",
       "outcome": "loss",
       "rank": 0,
-      "rank_type": null,
       "map_name": "de_mirage",
       "leetify_rating": -0.0052,
       "score": [
@@ -1377,7 +1377,6 @@
       "data_source": "gamers_club",
       "outcome": "loss",
       "rank": 0,
-      "rank_type": null,
       "map_name": "de_inferno",
       "leetify_rating": -0.0563,
       "score": [
@@ -1396,7 +1395,6 @@
       "data_source": "gamers_club",
       "outcome": "loss",
       "rank": 0,
-      "rank_type": null,
       "map_name": "de_cache",
       "leetify_rating": -0.0166,
       "score": [
@@ -1415,7 +1413,6 @@
       "data_source": "gamers_club",
       "outcome": "loss",
       "rank": 0,
-      "rank_type": null,
       "map_name": "de_inferno",
       "leetify_rating": -0.0639,
       "score": [
@@ -1700,7 +1697,6 @@
       "data_source": "gamers_club",
       "outcome": "loss",
       "rank": 0,
-      "rank_type": null,
       "map_name": "de_inferno",
       "leetify_rating": -0.0913,
       "score": [
@@ -1719,7 +1715,6 @@
       "data_source": "gamers_club",
       "outcome": "win",
       "rank": 0,
-      "rank_type": null,
       "map_name": "de_mirage",
       "leetify_rating": 0.0059,
       "score": [
@@ -1909,7 +1904,6 @@
       "data_source": "gamers_club",
       "outcome": "loss",
       "rank": 0,
-      "rank_type": null,
       "map_name": "de_mirage",
       "leetify_rating": 0.0405,
       "score": [
@@ -1928,7 +1922,6 @@
       "data_source": "gamers_club",
       "outcome": "win",
       "rank": 0,
-      "rank_type": null,
       "map_name": "de_mirage",
       "leetify_rating": 0.0632,
       "score": [
@@ -1947,7 +1940,6 @@
       "data_source": "gamers_club",
       "outcome": "loss",
       "rank": 0,
-      "rank_type": null,
       "map_name": "de_nuke",
       "leetify_rating": -0.0132,
       "score": [
@@ -1978,39 +1970,20 @@
       "accuracy_enemy_spotted": 40.34,
       "accuracy_head": 10.42,
       "spray_accuracy": 43.24
-    },
-    {
-      "id": "655521e7-b15e-4eb1-b4d1-6b95dd6b3842",
-      "finished_at": "2026-07-11T00:05:49.000Z",
-      "data_source": "matchmaking",
-      "outcome": "loss",
-      "rank": 0,
-      "rank_type": 11,
-      "map_name": "de_cache",
-      "leetify_rating": 0.0187,
-      "score": [
-        1,
-        6
-      ],
-      "preaim": 2.05,
-      "reaction_time_ms": 531,
-      "accuracy_enemy_spotted": 43.48,
-      "accuracy_head": 10,
-      "spray_accuracy": 50
     }
   ],
   "recent_teammates": [
     {
-      "steam64_id": "76561198077507159",
-      "recent_matches_count": 46
-    },
-    {
       "steam64_id": "76561198306330610",
-      "recent_matches_count": 59
+      "recent_matches_count": 60
     },
     {
       "steam64_id": "76561198453992619",
       "recent_matches_count": 59
+    },
+    {
+      "steam64_id": "76561198077507159",
+      "recent_matches_count": 45
     },
     {
       "steam64_id": "76561198074957298",
@@ -2026,7 +1999,7 @@
     },
     {
       "steam64_id": "76561198288041264",
-      "recent_matches_count": 17
+      "recent_matches_count": 16
     }
   ]
 }
